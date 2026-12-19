@@ -78,6 +78,24 @@ Usa esta tabla para describir los elementos del claro y de la colina cercana con
    - *Conocimiento Arcano / Religión (CD 10):* comprenden que no están atrapados en una prisión hostil, sino en un **umbral onírico** que responde a la compañía humana.
 3. **Ascenso a la colina y elección del primer portal:** la aventura es **modular**. Una vez encendido el arco que desean visitar (o los cinco), el grupo sube la suave pendiente nevada y cruza el umbral elegido. El orden sugerido (Cap. 1 → Cap. 2 → Cap. 3 → Cap. 4 → Cap. 5) ofrece una curva muy equilibrada de acertijos físicos.
 
+> [!NOTE]
+> **Texto para leer en voz alta — El primer arco que despierta** *(solo la primera vez)*
+> *«En cuanto tus dedos rodean el cristal tibio de la luminaria, el rescoldo interior no se limita a alumbrarte la palma: da un latido hondo, como un corazón que llevaba siglos dormido. La luz de color **[color]** se escapa en un hilo fino desde tus manos, cruza el mantel en silencio y serpentea cuesta arriba sobre la nieve virgen.*
+>
+> *Allá arriba, en la cresta de la colina, uno de los cinco arcos de piedra se estremece. La escarcha que lo cubría se quiebra con un tintineo limpio y cae en polvo brillante. De repente, el hueco vacío deja de mostrar la noche: se llena de un resplandor **[color]** que palpita despacio, y por la ladera desciende una brisa tibia cargada de **[aroma de su hogar]** y el eco muy lejano de **[sonido de su tierra]**.*
+>
+> *Los otros cuatro arcos continúan mudos y oscuros a su lado… esperando a que alguien se atreva a sostener su luz.»*
+
+*(Para las siguientes veces, basta una frase rápida: «El segundo / tercer arco cobra vida en la colina con un destello [color] y aroma a [aroma].»)*
+
+| Si el primero en tocar su lámpara es… | `[color]` | `[aroma de su hogar]` | `[sonido de su tierra]` |
+| :--- | :--- | :--- | :--- |
+| **Alonso** *(España)* | ámbar dorado | azahar, canela y pan recién horneado | unas campanas lejanas en la plaza |
+| **Fiore** *(Italia)* | carmesí y cobre | castañas asadas y madera de chimenea | una *zampogna* y una risa de pandereta |
+| **Xóchitl** *(México)* | terracota y magenta | copal, canela y ponche caliente | guitarras suaves y papel picado al viento |
+| **Eirik** *(Folclore Nórdico)* | verde aurora y plata | resina de abeto y abedul helado | el crujido cristalino de la aurora boreal |
+| **Zofia** *(Europa del Este)* | azul cobalto y miel | cera de abeja, heno seco y remolacha tibia | un violín dulce tras un cristal escarchado |
+
 ## 4. Tono, atmósfera y pilares de juego
 
 > [!TIP]
