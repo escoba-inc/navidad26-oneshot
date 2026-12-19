@@ -47,7 +47,7 @@ Pequeñas siluetas translúcidas de escarcha y vaho azulado con forma de niños 
 
 *Elemental mediano, neutral (manifestación de la silla vacía y el temor al abandono) · Valor de Desafío 1/4 (50 PX)*
 
-Una figura esbelta sin rostro esculpida en hielo ahumado y terciopelo azul marino que se alza entre la sexta cabecera y el grupo. En su pecho gira lentamente una pequeña esfera de nieve quieta. No ruge: **su mayor amenaza es el silencio pesado que proyecta a su alrededor**.
+Una figura esbelta sin rostro esculpida en hielo ahumado y terciopelo azul marino que se alza entre la sexta silla y el grupo. En su pecho gira lentamente una pequeña esfera de nieve quieta. No ruge: **su mayor amenaza es el silencio pesado que proyecta a su alrededor**.
 
 | Campo | Valor |
 | :--- | :--- |

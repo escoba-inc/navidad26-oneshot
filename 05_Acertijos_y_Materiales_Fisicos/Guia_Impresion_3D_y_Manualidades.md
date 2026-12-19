@@ -23,7 +23,8 @@
 ## 2. Lista de la compra recomendada (económica y reutilizable)
 
 ### Para la mesa y el ambiente
-- **6 velas LED** de luz cálida tipo té (para el *Reloj del Solsticio* y el farolillo de las Posadas — **nunca uses velas de llama real cerca de papel**).
+- **`1` vela real en vaso de cristal (`4,5–5 h`, o `6 h` para más margen) + `1` caja de cerillas** *(y una segunda vela igual de repuesto)*: es el **reloj físico del alba** que se enciende al principio de la sesión cuando el Viajero prende la cerilla. **Colócala sobre un plato cerámico estable y lejos de cualquier papel.**
+- **Velas LED** de luz cálida tipo té (1–2 para el farolillo de las Posadas y opcionales de ambiente — **nunca uses llama real dentro del farolillo de papel**).
 - **1 linterna LED potente** (o el flash de un teléfono móvil) para el proyector de sombras del Cap. 4.
 - **Snacks inmersivos opcionales** (¡suben la magia de la sesión al 200 %!): un pequeño roscón o pan dulce con sorpresa, caramelos de anís o regaliz (*carbón dulce*), ponche o chocolate caliente, galletas de miel/jengibre y obleas finas o barquillos (*Opłatek*).
 
@@ -49,12 +50,13 @@
 - **7 días antes:** imprime el Cryptex (Acertijo 01) y las 3 placas de sombras (Acertijo 04). Comprueba tolerancias girando los anillos antes del día de juego.
 - **3 días antes:** recorta y prueba el **Farolillo de las Posadas** (ensámblalo sin pegar definitivamente las uniones para entregarlo en piezas) y haz una **prueba a oscuras de las sombras** midiendo con regla las distancias `0 · 10 · 20 · 30 · 50 cm`.
 - **1 día antes:** imprime/recorta las **tarjetas musicales** (Acertijo 02), las **12 fichas y el mantel** (Acertijo 05), y prepara los **5 sobres de papel craft** (uno por capítulo) etiquetados del 1 al 5 para sacarlos mágicamente de debajo de la mesa cuando empiece cada portal.
-- **1 hora antes de jugar:** comprueba baterías de las velas LED y del móvil/linterna, reparte las fichas de `03_Personajes_Jugadores/` en sus carpetas o impresas, y coloca la Vela Maestra del Solsticio en el centro.
+- **1 hora antes de jugar:** comprueba baterías de las velas LED y del móvil/linterna, reparte las fichas de `03_Personajes_Jugadores/` en sus carpetas o impresas, y deja preparada **sin encender** la vela real en vaso junto a la caja de cerillas (y un cronómetro silencioso en el móvil como respaldo).
 
 ## 4. Checklist exprés del Dungeon Master
 
 ```text
-[ ] 6 velas LED cálidas + pilas comprobadas
+[ ] 1 vela real en vaso (4,5–5 h, o 6 h) + caja de cerillas + 1 vela de repuesto
+[ ] Vela(s) LED cálidas para el farolillo + pilas comprobadas
 [ ] Sobre 1 (España): Cryptex montado en clave falsa + mini Roscón dentro + 6 versos
 [ ] Sobre 2 (Italia): Tarjetas Dulces/Carbón + lista de villancicos/audio listo
 [ ] Sobre 3 (México): 5 paneles del farolillo + base + techo + cinta + vela LED + 4 estrofas

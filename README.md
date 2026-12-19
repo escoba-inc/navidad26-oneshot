@@ -14,7 +14,7 @@
 >
 > — **El Viajero Solitario**
 
-Cinco aventureros que jamás se han visto comparten un mismo sueño en la víspera del solsticio y despiertan en un **Nexo invernal** frente a una mesa vacía. No hay un villano malvado que derrotar: para evitar que el espíritu de reunión se desvanezca, deberán cruzar cinco portales —guiados en cada tierra por el compañero originario de ella— y reunir **cinco Esencias de Hogar** (un plato, una melodía, una luz, un gesto y un recuerdo) antes de invitar al Viajero a cenar.
+Cinco aventureros que jamás se han visto comparten un mismo sueño antes del 24 de diciembre y despiertan en un **Nexo invernal** con **seis sillas y seis luminarias**: cinco tenuemente iluminadas y una sexta completamente apagada en la cabecera. No hay un villano malvado que derrotar: tras ver desvanecerse la silueta sombría del Viajero Solitario, en lo alto de una colina cercana se recortan **cinco arcos de piedra apagados** que se encienden uno a uno cuando un jugador sujeta o toca su lámpara en la mesa. Para prender el sexto fanal antes de que la silla se desvanezca en escarcha, deberán reunir **cinco Esencias de Hogar** (un plato, una melodía, una luz, un gesto y un recuerdo) e invitarle a cenar.
 
 > [!WARNING]
 > **Para jugadores:** No abráis las carpetas de trama, capítulos, PNJs ni acertijos. Leed **únicamente** vuestra ficha asignada en `03_Personajes_Jugadores/`.
@@ -70,13 +70,13 @@ Reparte cada ficha por separado antes de la sesión (cada una contiene la hoja D
 
 ## Ritmo de sesión
 
-Duración orientativa de **4 h 30 min** (con el *Reloj del Solsticio* de 6 velas): prólogo en el Nexo (`20 min`) · cinco capítulos modulares de `35–40 min` con una pausa de `15 min` tras el segundo · clímax final (`50 min`). Si dispones de menos tiempo, puedes jugar una versión de 3 horas con 3 portales (ver [Guía del DM](01_Trama_Principal/02_Guia_del_DM_y_Relevos.md)).
+Duración orientativa de **4 h 30 min** contrarreloj con **una vela real de `4,5–5 h` en mesa** (encendida con cerilla por el Viajero al inicio; si se apaga antes de tiempo, irrumpe el jefe final y se pierde la partida): prólogo (`20 min`) · cinco capítulos modulares de `35–40 min` con una pausa de `15 min` tras el segundo · clímax final (`50 min`). Si dispones de menos tiempo, puedes usar una vela de `3 h` con 3 portales (ver [Guía del DM](01_Trama_Principal/02_Guia_del_DM_y_Relevos.md)).
 
 <details>
 <summary><b>Notas rápidas de preparación y compatibilidad (GitHub + Obsidian)</b></summary>
 <br>
 
-- **Antes de empezar:** prepara 6 velas LED cálidas, los 5 sobres de capítulo y envía en privado cada ficha `PJ01`–`PJ05`.
+- **Antes de empezar:** prepara la **vela real de `4,5–5 h` con cerillas** (y LED para el farolillo de papel), los 5 sobres de capítulo y envía en privado cada ficha `PJ01`–`PJ05`.
 - **En GitHub:** todos los enlaces son relativos estándar y no hay tabla YAML al principio de los archivos.
 - **En Obsidian:** abre esta carpeta como bóveda (*Vault*) para usar el *Graph View* y el panel *Outline*. Los metadatos (`title::`, `type::`, `region::`, `status::`, `tags::`) se guardan en un bloque desplegable al pie de cada archivo.
 

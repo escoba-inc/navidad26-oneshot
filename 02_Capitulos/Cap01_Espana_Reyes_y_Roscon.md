@@ -77,7 +77,7 @@ Cuando el Cryptex cede, una ola de calor dulce recorre la plaza. El Roscón flot
 
 ## 5. Regreso al Nexo
 
-La cinta dorada rodea sus pies y los devuelve a la **Gran Mesa del Nexo**. Al depositar *El Pan de la Estrella* junto al **farol ámbar**, este se enciende con fuego cálido. La aurora boreal del cielo adquiere una banda dorada y **la Vela Maestra pierde 1 segmento** (quedan `5/6` si este es vuestro primer capítulo). Concede un *Aliento de Hogar* (recuperan la mitad de sus PG máximos y 1 espacio de conjuro/rasgo de descanso corto).
+La cinta dorada rodea sus pies y los devuelve a la **Gran Mesa del Nexo**. Al depositar *El Pan de la Estrella* junto al **farol ámbar**, este arde con luz plena y la aurora boreal del cielo adquiere una banda dorada. Sin embargo, el tiempo antes del alba avanza un paso (`5/6` en el reloj del solsticio): los bordes de la **sexta silla y su farol apagado** parecen desdibujarse ligeramente en escarcha. Concede un *Aliento de Hogar* (recuperan la mitad de sus PG máximos y 1 espacio de conjuro/rasgo de descanso corto).
 
 ---
 

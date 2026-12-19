@@ -62,7 +62,7 @@ El grupo lee/pronuncia esa palabra en coro junto a la Estrofa 4 (*«¡En nombre 
 
 ## 5. Regreso al Nexo
 
-De vuelta en el claro nevado, los personajes colocan el **farolillo real iluminado** junto al farol **terracota-magenta** de la mesa. Las auroras del Nexo suman destellos de coral y turquesa, y **la Vela Maestra pierde 1 segmento**. Concede el *Aliento de Hogar* y, si seguís el orden recomendado, **este es un momento estupendo para un descanso de 15 minutos con bebidas calientes**.
+De vuelta en el claro nevado, los personajes colocan el **farolillo real iluminado** junto al farol **terracota-magenta** de la mesa, avivando su luz plena. Las auroras del Nexo suman destellos de coral y turquesa, mientras el reloj del solsticio pierde 1 segmento y la **sexta silla** parece aún más frágil bajo la escarcha. Concede el *Aliento de Hogar* y, si seguís el orden recomendado, **este es un momento estupendo para un descanso de 15 minutos con bebidas calientes**.
 
 ---
 

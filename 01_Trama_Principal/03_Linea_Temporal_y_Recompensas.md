@@ -8,17 +8,23 @@
 
 ## 1. El Reloj del Solsticio (gestión visual de la tensión)
 
-En el centro de la Gran Mesa del Nexo arde la **Vela Maestra del Solsticio**. Físicamente en tu mesa de juego puedes colocar **6 velas LED** (o dibujar un reloj circular de 6 porciones en una hoja/pizarra):
+En el prólogo, el Viajero Solitario enciende con una cerilla una **vela real en la mesa** que simboliza el tiempo que queda antes del alba (**reloj físico contrarreloj**). Al mismo tiempo, en la cabecera de la Gran Mesa aguardan **la sexta silla y el sexto fanal, completamente apagado**, que se van desdibujando conforme baja la cera:
 
-| Segmentos restantes | Estado de la Vela y del Nexo | Efecto narrativo |
+> [!TIP]
+> **Qué vela comprar y cómo gestionarla**
+> - **Duración recomendada:** **vela de `4,5` a `5 horas`** en vaso de cristal (o **`6 horas`** si tu grupo es muy rolero o incluís una pausa larga sin apagarla). Evita las velas de té pequeñas estándar, ya que con corrientes de aire suelen quedarse en `3–3,5 h`.
+> - **Control:** compra **dos iguales** (por si hay accidente o prueba previa) y lleva un **cronómetro silencioso** en el móvil solo para ti. Puedes marcar 6 rayas con rotulador borrable en el exterior del vaso.
+> - **Pausa de 15 min:** decide antes si apagas la vela durante el descanso (y la reenciendes con otra cerilla al volver) o la dejas correr.
+
+| Segmentos restantes | Estado de la Vela del Alba y de la sexta silla | Efecto narrativo |
 | :---: | :--- | :--- |
-| **6 / 6** | Llama alta y dorada; nieve tibia. | Comienzo de la aventura. El grupo despierta y cruza el primer portal. |
-| **5 / 6** | Un fino halo azulado roza la base de la vela. | Se completa el 1.er capítulo (o tras 40 min). El cielo del Nexo gana su primer matiz cálido. |
-| **4 / 6** | La escarcha dibuja helechos en las sillas vacías. | Tras el 2.º capítulo. Se oyen por primera vez notas suaves de música en el Nexo. |
-| **3 / 6** | La llama titila; la silueta del Viajero se mueve levemente. | Ecuador de la aventura (momento ideal para el descanso). |
-| **2 / 6** | El viento helado intenta silenciar los portales abiertos. | Tras el 4.º capítulo. El Viajero levanta ligeramente la cabeza desde la neblina. |
-| **1 / 6** | Solo queda un rescoldo brillante rodeado de vapor. | Inicio del [Cap. 06 · Clímax](../02_Capitulos/Cap06_Climax_El_Viajero_Solitario.md). Última oportunidad antes del alba. |
-| **0 / 6** | **El alba gris** (solo si se agota en el clímax). | Desenlace agridulce (ver sección de finales en el Cap. 06). |
+| **6 / 6** | Vela recién encendida con cerilla; la sexta silla aún conserva su silueta sólida, cubierta de fina escarcha; el sexto farol está apagado. | Comienzo de la aventura. El Viajero se desvanece y los cinco arcos de la colina esperan apagados. |
+| **5 / 6** | Primer tramo consumido; los bordes tallados de la sexta silla empiezan a difuminarse en vaho azul. | Se completa el 1.er capítulo (o tras ~40 min). El cielo del Nexo gana su primer matiz cálido. |
+| **4 / 6** | Cera cerca de un tercio; la escarcha dibuja helechos que parecen devorar el respaldo vacío. | Tras el 2.º capítulo. Se oyen por primera vez notas suaves de música en el Nexo. |
+| **3 / 6** | Mitad de la vela; la madera de la sexta silla parece semitransparente y más lejana. | Ecuador de la aventura (momento ideal para la pausa). |
+| **2 / 6** | Queda poca cera; el viento helado intenta silenciar los arcos abiertos y apenas brilla un contorno del sexto fanal. | Tras el 4.º capítulo. Un suspiro débil atraviesa la niebla de la cabecera. |
+| **1 / 6** | Último dedo de cera / llama baja; la sexta silla está a punto de desvanecerse por completo en escarcha y olvido. | Inicio del [Cap. 06 · Clímax](../02_Capitulos/Cap06_Climax_El_Viajero_Solitario.md). Última oportunidad para prender el sexto farol antes de que muera la llama. |
+| **0 / 6** | **La vela se apaga antes de tiempo** *(llama extinta)*. | **Resolución prematura:** salta de inmediato el enfrentamiento contra el Viajero Solitario helado (ver [Cap. 06](../02_Capitulos/Cap06_Climax_El_Viajero_Solitario.md#si-la-vela-del-alba-se-apaga-antes-de-tiempo-resolución-prematura)). |
 
 > [!TIP]
 > **Avance del reloj sin estrés**
@@ -53,13 +59,13 @@ Entre capítulo y capítulo, el grupo vuelve brevemente al **Nexo de las Cinco L
 Imprime o copia esta tabla en tus notas de sesión para marcar el progreso sobre la marcha:
 
 ```text
-[ ] Prólogo en el Nexo — Vela: 6/6
-[ ] Cap. 01 España (Alonso)    | Cryptex: CORONA   | Esencia: [ ] El Plato     | Vela: 5/6
-[ ] Cap. 02 Italia (Fiore)     | Villancicos: 3/3  | Esencia: [ ] La Melodía   | Vela: 4/6
-[ ] Cap. 03 México (Xóchitl)   | Farolillo: HOGAR  | Esencia: [ ] La Luz       | Vela: 3/6
-[ ] Cap. 04 Nórdico (Eirik)    | Sombras: 3 Runas  | Esencia: [ ] El Gesto     | Vela: 2/6
-[ ] Cap. 05 Este (Zofia)       | 12 Platos OK      | Esencia: [ ] El Recuerdo  | Vela: 1/6
-[ ] Cap. 06 Clímax             | 5 Esencias + Último Plato -> Banquete Completo
+[ ] Prólogo en el Nexo — El Viajero se desvanece | Reloj: 6/6 | Portales revelados: [ ] [ ] [ ] [ ] [ ]
+[ ] Cap. 01 España (Alonso)    | Cryptex: CORONA   | Esencia: [ ] El Plato     | Reloj: 5/6
+[ ] Cap. 02 Italia (Fiore)     | Villancicos: 3/3  | Esencia: [ ] La Melodía   | Reloj: 4/6
+[ ] Cap. 03 México (Xóchitl)   | Farolillo: HOGAR  | Esencia: [ ] La Luz       | Reloj: 3/6
+[ ] Cap. 04 Nórdico (Eirik)    | Sombras: 3 Runas  | Esencia: [ ] El Gesto     | Reloj: 2/6
+[ ] Cap. 05 Este (Zofia)       | 12 Platos OK      | Esencia: [ ] El Recuerdo  | Reloj: 1/6
+[ ] Cap. 06 Clímax             | 5 Esencias + Último Plato -> 6.º Farol encendido y Banquete Completo
 ```
 
 ---

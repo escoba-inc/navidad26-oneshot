@@ -72,7 +72,7 @@ Cuando el grupo completa el gesto, el viento se detiene y los faroles apagados d
 
 ## 5. Regreso al Nexo
 
-El zorro ladra una sola nota de campanilla y la aurora los envuelve de vuelta al claro de la **Gran Mesa**. Al depositar el broche junto al **farol verde aurora y plata**, la luz boreal del Nexo brilla con fuerza cristalina y **la Vela Maestra pierde 1 segmento**. Concede el *Aliento de Hogar*.
+El zorro ladra una sola nota de campanilla y la aurora los envuelve de vuelta al claro de la **Gran Mesa**. Al depositar el broche junto al **farol verde aurora y plata**, la luz boreal del Nexo brilla con fuerza cristalina, mientras el reloj del solsticio pierde 1 segmento y apenas se distingue un contorno del **sexto farol apagado** entre la escarcha. Concede el *Aliento de Hogar*.
 
 ---
 

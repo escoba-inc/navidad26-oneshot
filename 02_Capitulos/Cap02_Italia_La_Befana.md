@@ -74,7 +74,7 @@ Al completarse la tercera ronda, la chimenea exhala un acorde cálido como si de
 
 ## 5. Regreso al Nexo
 
-La Befana los despide barriendo el suelo en círculo hasta abrir el regreso con un guiño: *«¡Y acordaos de cantarle fuerte a ese muchacho cabezón de la mesa!»*. De vuelta en el **Nexo**, encienden el **farol carmesí-cobre** con la cajita musical. La aurora se enciende con franjas rubí y oro, y **la Vela Maestra pierde 1 segmento**. Concede el *Aliento de Hogar*.
+La Befana los despide barriendo el suelo en círculo hasta abrir el regreso con un guiño: *«¡Y acordaos de cantarle fuerte a ese muchacho cabezón de la mesa!»*. De vuelta en el **Nexo**, depositan la cajita musical junto al **farol carmesí-cobre**, que brilla con calor vivo. La aurora se enciende con franjas rubí y oro, mientras el reloj antes del alba pierde 1 segmento y la escarcha avanza un poco sobre la **sexta silla y su farol apagado**. Concede el *Aliento de Hogar*.
 
 ---
 

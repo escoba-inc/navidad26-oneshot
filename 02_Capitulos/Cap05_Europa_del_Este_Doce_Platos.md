@@ -80,7 +80,7 @@ Marek parte una oblea blanca ceremonial (**Opłatek**) y la ofrece a Zofia y al 
 
 ## 5. Regreso al Nexo
 
-Cuando los cinco atraviesan de vuelta el arco cobalto, **los cinco faroles de la Gran Mesa están por fin encendidos** (si este fue vuestro último portal). La Vela Maestra chisporrotea a **`1/6`** y la niebla azulada de la sexta cabecera comienza a abrirse: es hora del [Capítulo 6 · Clímax](./Cap06_Climax_El_Viajero_Solitario.md).
+Cuando los cinco atraviesan de vuelta el arco cobalto, **los cinco faroles de los aventureros arden al fin con luz plena** (si este fue vuestro último portal). Solo queda **`1/6`** del tiempo antes del alba: la **sexta silla y el sexto farol apagado** están a punto de deshacerse por completo en la escarcha, y la niebla azulada de la cabecera comienza a abrirse para dar paso al [Capítulo 6 · Clímax](./Cap06_Climax_El_Viajero_Solitario.md).
 
 ---
 
