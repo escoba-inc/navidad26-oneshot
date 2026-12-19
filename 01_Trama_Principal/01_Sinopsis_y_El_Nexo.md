@@ -27,7 +27,7 @@ Antes de empezar, pide a cada jugador que lea el resumen de su personaje y que a
 
 > [!NOTE]
 > **Texto para leer en voz alta — La Visión del 24 de Diciembre**
-> *«Es una fría noche de invierno en vuestros hogares, poco antes de la esperada fecha: el 24 de diciembre. A leguas y mares de distancia unos de otros, al cerrar los ojos esa noche, el sueño no es vuestro: compartís una misma visión. Os veis ante una mesa larga de roble oscuro en medio de un claro nevado donde los copos caen despacio y tintinean como campanas de cristal. Sobre el mantel reposan seis linternas: cinco de ellas tenuemente iluminadas —dorado, carmesí, terracota, verde aurora y azul cobalto— y una sexta lámpara en la cabecera, completamente muerta y cubierta de escarcha junto a una sexta silla vacía.*
+> *«Es una fría noche de invierno en vuestros hogares, poco antes de la esperada fecha: el 24 de diciembre. A leguas y mares de distancia unos de otros, al cerrar los ojos esa noche, el sueño no es vuestro: compartís una misma visión. Os veis ante una mesa larga de roble oscuro en medio de un claro nevado donde los copos caen despacio y tintinean como campanas de cristal. Sobre el mantel reposan seis linternas: cinco de ellas tenuemente iluminadas al borde de extinguirse —dorado, carmesí, terracota, verde aurora y azul cobalto— y una sexta lámpara en la cabecera, completamente muerta y cubierta de escarcha junto a una sexta silla vacía.*
 >
 > *Un copo de nieve dorado os roza la frente… y despertáis con frío en las manos y olor a pino, canela y madera quemada. Ya no estáis en vuestras casas. Os habéis levantado en otro sitio.»*
 
